@@ -1,0 +1,5 @@
+aiogram[proxy]>=3.22,<4
+httpx[socks]>=0.28,<1
+pydantic>=2.14,<3
+python-socks[asyncio]>=2.4,<4
+Telethon>=1.46,<2
